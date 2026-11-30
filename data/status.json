@@ -1,12 +1,12 @@
 {
-  "run_time": "2026-11-29T14:16:51Z",
-  "run_date": "2026-11-29",
+  "run_time": "2026-11-30T16:57:53Z",
+  "run_date": "2026-11-30",
   "first_run_date": "2026-11-10",
-  "days_with_success": 20,
+  "days_with_success": 21,
   "items": 15,
   "new_today": [],
   "gone_today": [],
-  "previous_date": "2026-11-28",
+  "previous_date": "2026-11-29",
   "sources": [
     {
       "name": "yahoo",
