@@ -359,3 +359,18 @@ date,item_id,item,source,category,close,change,change_pct,open,high,low,prev_clo
 2026-12-03,PTON,Peloton,yahoo,Equipment & Wearables,5.82,0.19,3.3748,5.6,5.89,5.6,5.63,9301407,2026-12-02,USD
 2026-12-03,UAA,Under Armour,yahoo,Apparel & Footwear,4.57,0.02,0.4396,4.55,4.655,4.5,4.55,9608027,2026-12-02,USD
 2026-12-03,XPOF,Xponential Fitness,yahoo,Gyms & Studios,4.44,-0.28,-5.9322,4.72,4.7,4.39,4.72,327411,2026-12-02,USD
+2026-12-04,AS,Amer Sports,yahoo,Equipment & Wearables,31.09,0.03,0.0966,30.73,31.15,30.18,31.06,4486863,2026-12-03,USD
+2026-12-04,ASO,Academy Sports,yahoo,Sporting Goods Retail,66.02,-2.21,-3.239,67,67.2,65.93,68.23,1291229,2026-12-03,USD
+2026-12-04,BRBR,BellRing Brands,yahoo,Fitness Nutrition,16.95,0.76,4.6943,15.88,16.95,15.72,16.19,3382864,2026-12-03,USD
+2026-12-04,CELH,Celsius Holdings,yahoo,Fitness Nutrition,33.58,2.65,8.5677,30.22,33.6,30.2,30.93,8720600,2026-12-03,USD
+2026-12-04,DECK,Deckers (Hoka),yahoo,Apparel & Footwear,80.98,-0.47,-0.577,80.05,81.39,79.48,81.45,3740710,2026-12-03,USD
+2026-12-04,DKS,Dick's Sporting Goods,yahoo,Sporting Goods Retail,147.78,-0.1,-0.0676,144.85,148.87,144.35,147.88,1382923,2026-12-03,USD
+2026-12-04,GRMN,Garmin,yahoo,Equipment & Wearables,289.22,2.86,0.9987,286.3,291.02,285,286.36,607805,2026-12-03,USD
+2026-12-04,LTH,Life Time Group,yahoo,Gyms & Studios,49.62,1.11,2.2882,48.57,49.84,47.62,48.51,2378310,2026-12-03,USD
+2026-12-04,LULU,Lululemon,yahoo,Apparel & Footwear,103.14,-0.77,-0.741,101.68,104.32,101.54,103.91,2195800,2026-12-03,USD
+2026-12-04,NKE,Nike,yahoo,Apparel & Footwear,36.07,0.61,1.7203,34.75,36.18,34.59,35.46,22461385,2026-12-03,USD
+2026-12-04,ONON,On Holding,yahoo,Apparel & Footwear,31.47,0.73,2.3748,30.17,31.555,30.08,30.74,5743764,2026-12-03,USD
+2026-12-04,PLNT,Planet Fitness,yahoo,Gyms & Studios,57.27,-0.66,-1.1393,57.34,57.665,56.22,57.93,962752,2026-12-03,USD
+2026-12-04,PTON,Peloton,yahoo,Equipment & Wearables,5.805,-0.015,-0.2577,5.77,5.905,5.69,5.82,15118223,2026-12-03,USD
+2026-12-04,UAA,Under Armour,yahoo,Apparel & Footwear,4.67,0.1,2.1882,4.52,4.69,4.463,4.57,10057449,2026-12-03,USD
+2026-12-04,XPOF,Xponential Fitness,yahoo,Gyms & Studios,4.62,0.18,4.0541,4.43,4.7,4.35,4.44,316968,2026-12-03,USD
