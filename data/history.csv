@@ -419,3 +419,18 @@ date,item_id,item,source,category,close,change,change_pct,open,high,low,prev_clo
 2026-12-07,PTON,Peloton,yahoo,Equipment & Wearables,5.93,0.125,2.1533,5.83,5.95,5.75,5.805,8555600,2026-12-04,USD
 2026-12-07,UAA,Under Armour,yahoo,Apparel & Footwear,4.8,0.13,2.7837,4.75,4.83,4.69,4.67,11310500,2026-12-04,USD
 2026-12-07,XPOF,Xponential Fitness,yahoo,Gyms & Studios,4.71,0.09,1.9481,4.71,4.83,4.68,4.62,271100,2026-12-04,USD
+2026-12-08,AS,Amer Sports,yahoo,Equipment & Wearables,29.99,-0.42,-1.3811,30.17,30.41,29.79,30.41,3473900,2026-12-07,USD
+2026-12-08,ASO,Academy Sports,yahoo,Sporting Goods Retail,62.03,-4.41,-6.6376,66.27,66.27,61.45,66.44,3107600,2026-12-07,USD
+2026-12-08,BRBR,BellRing Brands,yahoo,Fitness Nutrition,17.48,0.7,4.1716,17.08,17.615,16.67,16.78,3284300,2026-12-07,USD
+2026-12-08,CELH,Celsius Holdings,yahoo,Fitness Nutrition,35.69,1.85,5.4669,33.66,35.77,33.61,33.84,7996200,2026-12-07,USD
+2026-12-08,DECK,Deckers (Hoka),yahoo,Apparel & Footwear,75.99,-4.32,-5.3792,79.92,80.33,75.63,80.31,6347100,2026-12-07,USD
+2026-12-08,DKS,Dick's Sporting Goods,yahoo,Sporting Goods Retail,138.81,-3.73,-2.6168,142.02,142.68,137.35,142.54,1839700,2026-12-07,USD
+2026-12-08,GRMN,Garmin,yahoo,Equipment & Wearables,286.69,-3.33,-1.1482,291.18,296.36,283.49,290.02,648400,2026-12-07,USD
+2026-12-08,LTH,Life Time Group,yahoo,Gyms & Studios,49.44,-0.12,-0.2421,50,50.3,49.3,49.56,2837100,2026-12-07,USD
+2026-12-08,LULU,Lululemon,yahoo,Apparel & Footwear,96.89,-5.67,-5.5285,103.3,103.3,96.45,102.56,4139300,2026-12-07,USD
+2026-12-08,NKE,Nike,yahoo,Apparel & Footwear,34.19,-0.55,-1.5832,34.83,35.19,34.11,34.74,20538300,2026-12-07,USD
+2026-12-08,ONON,On Holding,yahoo,Apparel & Footwear,30.8,-0.21,-0.6772,30.905,30.98,30.405,31.01,6745300,2026-12-07,USD
+2026-12-08,PLNT,Planet Fitness,yahoo,Gyms & Studios,56.9,1.02,1.8253,56.72,57.93,56.31,55.88,1500700,2026-12-07,USD
+2026-12-08,PTON,Peloton,yahoo,Equipment & Wearables,5.64,-0.29,-4.8904,5.94,6.03,5.615,5.93,10433500,2026-12-07,USD
+2026-12-08,UAA,Under Armour,yahoo,Apparel & Footwear,4.68,-0.12,-2.5,4.8,4.86,4.63,4.8,9369300,2026-12-07,USD
+2026-12-08,XPOF,Xponential Fitness,yahoo,Gyms & Studios,4.52,-0.19,-4.034,4.72,4.72,4.505,4.71,268200,2026-12-07,USD
