@@ -143,3 +143,6 @@ run_time,date,source,ok,count,error
 2026-12-18T11:21:41Z,2026-12-18,yahoo,True,15,
 2026-12-18T11:21:41Z,2026-12-18,nasdaq,False,0,no usable items (ReadTimeout)
 2026-12-18T11:21:41Z,2026-12-18,finnhub,True,15,
+2026-12-19T10:48:03Z,2026-12-19,yahoo,True,15,
+2026-12-19T10:48:03Z,2026-12-19,nasdaq,False,0,no usable items (ReadTimeout)
+2026-12-19T10:48:03Z,2026-12-19,finnhub,True,15,
